@@ -96,7 +96,6 @@ Minha conclusão é que o SQL deve ser usado para explorar e validar o banco ant
 Com a validação feita no SQL, desenvolvi um dashboard no Power BI para responder às perguntas de negócio de forma interativa. O projeto tem 4 páginas de análise e 2 páginas usadas como tooltip, além de uma tabela de datas (`Dim_date`) criada no Power Query.
 
 - [Dashboard online](https://app.powerbi.com/view?r=eyJrIjoiNTFmNWI3YjItOWM1Yi00YTg2LTllMTUtMDJlY2Q1N2E0Mjc4IiwidCI6IjY1OWNlMmI4LTA3MTQtNDE5OC04YzM4LWRjOWI2MGFhYmI1NyJ9)
-- [Arquivo .pbix](Power%20BI/BikeStore.pbix)
 
 ## Principais conclusões
 
@@ -109,8 +108,6 @@ Na página **Store**, é possível ver que a receita caiu cerca de 97,25% entre 
 ### 2. Produtos
 
 Na página **Products** estão os 10 produtos que mais geraram receita e os 10 mais vendidos. Também é possível ver detalhes no gráfico **Sales Qty**.
-
-[Conclusão sobre reposição de estoque: escreva após cruzar a tabela de estoque com o ritmo de vendas]
 
 ![Página Products](Imagens/3.png)
 
