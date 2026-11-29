@@ -1,0 +1,11 @@
+SELECT
+    PB.Name AS 'MARCA',
+    FORMAT(SUM(CASE WHEN YEAR(SSO.OrderDate) = 2009 THEN SO.LineTotal END), 'N2') AS 'TOTAL 2009',
+    FORMAT(SUM(CASE WHEN YEAR(SSO.OrderDate) = 2019 THEN SO.LineTotal END), 'N2') AS 'TOTAL 2019'
+FROM Sales.OrderItem AS SO
+INNER JOIN Production.Product PP ON PP.ProductID = SO.ProductID
+INNER JOIN Production.Brand PB ON PB.BrandID = PP.BrandID
+INNER JOIN Sales.[Order] SSO ON SO.OrderID = SSO.OrderID
+WHERE YEAR(SSO.OrderDate) IN (2009, 2019)
+GROUP BY PB.Name
+ORDER BY PB.Name

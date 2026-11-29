@@ -1,0 +1,11 @@
+SELECT
+	SE.FullName AS 'NAME',
+	FORMAT (COUNT (SO.OrderID), 'N2')  AS 'QTD VENDAS',
+	FORMAT (AVG (SOI.LineTotal), 'N2') AS 'MÉDIA VL VENDAS',
+	FORMAT (SUM (SOI.LineTotal), 'N2') AS 'TOTAL VL VENDAS'
+FROM Sales.Employee AS SE
+INNER JOIN Sales.[Order] SO ON SO.EmployeeID = SE.EmployeeID
+INNER JOIN Sales.OrderItem SOI ON SOI.OrderID = SO.OrderID
+WHERE YEAR (SO.OrderDate) = 2019
+GROUP BY SE.FullName
+ORDER BY SUM (SOI.LineTotal) DESC, COUNT (SO.OrderID) DESC

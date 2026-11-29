@@ -1,0 +1,27 @@
+{
+  "name": "BikeStore",
+  "dataColors": [
+    "#F77F00",
+    "#1B2A41",
+    "#2A9D8F",
+    "#E9C46A",
+    "#E63946",
+    "#457B9D",
+    "#6C757D",
+    "#A8DADC"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1B2A41",
+  "tableAccent": "#F77F00",
+  "good": "#2A9D8F",
+  "neutral": "#E9C46A",
+  "bad": "#E63946",
+  "maximum": "#F77F00",
+  "center": "#E9C46A",
+  "minimum": "#A8DADC",
+  "null": "#6C757D",
+  "textClasses": {
+    "title": { "fontFace": "Arial", "fontSize": 14, "color": "#1B2A41" },
+    "label": { "fontFace": "Arial", "fontSize": 10, "color": "#1B2A41" }
+  }
+}
